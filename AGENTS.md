@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## GitHub Pages
+- The page body lives in src/components/portfolio/Portfolio.tsx so both the TanStack route and the static Pages entry (pages/, vite.pages.config.ts, `bun run build:pages` -> dist/) render the same thing; keep public asset URLs prefixed with import.meta.env.BASE_URL because Pages serves from a sub-path.
